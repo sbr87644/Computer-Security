@@ -37,7 +37,7 @@ This project explores whether LLM-generated embeddings of raw authentication log
 
 
 
-Notebook Descriptions
+### Notebook Descriptions
 1. Synthetic Proof of Concept (proof_of_concept_trial.ipynb)
 
 This notebook represents an early exploratory phase of the project.
@@ -106,7 +106,7 @@ All experimental results discussed in the report are derived from this notebook.
 
 
 
-Key Findings
+### Key Findings
 
 Rule-based rarity detection achieves high precision but very low recall, missing many suspicious events.
 
@@ -122,9 +122,9 @@ Balanced logistic regression offers the most stable tradeoff
 
 
 
-Dataset Access
+### Dataset Access
 
-The LANL authentication dataset is not included in this repository due to access restrictions.
+The LANL authentication dataset is not included in this repository.
 
 To reproduce the experiments:
 
