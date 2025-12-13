@@ -1,3 +1,29 @@
+## Dataset
+
+This project uses the LANL Authentication Dataset, a large-scale enterprise authentication log dataset released by Los Alamos National Laboratory for cybersecurity research.
+
+Due to the size of the dataset, the raw data files are **not included in this repository**.
+
+### How to Obtain the Dataset
+The dataset can be downloaded from the official LANL release page:
+
+https://csr.lanl.gov/data/cyber1/
+
+For our experiments, we used the following files:
+- `lanl-auth-dataset-1-00.bz2`
+- `lanl-auth-dataset-1-01.bz2`
+- `lanl-auth-dataset-1-02.bz2`
+
+### Expected Directory Structure
+After downloading, place the files in a local `data/` directory:
+
+
+
+
+
+
+
+
 AI-Driven Detection of Credential Misuse Using LLM-Based Log Analysis
 
 This repository contains the code and experiments for an AI/ML security project focused on detecting credential misuse in authentication logs using Large Language Model (LLM) embeddings. The project compares traditional rule-based detection with LLM-based semantic analysis on real enterprise authentication data.
